@@ -1,0 +1,1687 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <link rel="icon" href="./assets/logo.jpg" type="image/png" />
+    <title>Dr. Kenison Shrestha</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- navbar and hero section -->
+    <div class="mx-2">
+      <section
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] min-h-[60vh] relative flex flex-col justify-between text-white"
+      >
+        <!-- Background Photo & Gradient Wrapper -->
+        <div
+          class="absolute inset-0 rounded-[20px] overflow-hidden pointer-events-none"
+        >
+          <img
+            src="./assets/breadcrumbs.jpg"
+            alt="Mental Health Counseling Session"
+            class="w-full h-full object-cover object-top"
+          />
+
+          <!-- Plum / Purple Gradient Overlay -->
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                90deg,
+                #433950 0%,
+                rgba(67, 57, 80, 0.85) 35%,
+                rgba(67, 57, 80, 0) 90%,
+                rgba(67, 57, 80, 0) 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <!-- Sticky Navbar -->
+        <header
+          id="main-navbar"
+          class="sticky top-0 z-30 w-full border-b border-white/15 rounded-t-[20px] transition-all duration-300"
+        >
+          <div
+            class="max-w-[85rem] mx-auto px-5 sm:px-6 h-20 sm:h-28 flex items-center justify-between gap-4"
+          >
+            <!-- Brand -->
+            <a
+              href="/index.html"
+              class="flex items-center gap-3 shrink-0 group"
+            >
+              <div
+                class="hidden sm:block sm:w-14 sm:h-14 rounded-full shrink-0 overflow-hidden transition-transform duration-300 group-hover:scale-105"
+              >
+                <img
+                  src="./assets/logo.jpg"
+                  alt="Dr. Kenison Shrestha"
+                  class="w-full h-full rounded-full object-cover object-top"
+                />
+              </div>
+              <div class="leading-tight">
+                <span
+                  class="block text-[18px] sm:text-[20px] font-semibold tracking-tight text-white lato mb-0.5"
+                >
+                  Dr. Kenison Shrestha
+                </span>
+                <span
+                  class="block text-[13px] sm:text-[14px] font-normal tracking-normal text-white/80 sora mt-0.5"
+                >
+                  Consultant Psychiatrist
+                </span>
+              </div>
+            </a>
+
+            <!-- Nav Links -->
+            <nav
+              class="hidden lg:flex items-center gap-7 text-[16px] font-semibold leading-[19px] text-[#ffffff]"
+            >
+              <a href="/index.html" class="hover:text-[#e9fff4] transition"
+                >Home</a
+              >
+              <a href="/about.html" class="hover:text-[#e9fff4] transition"
+                >About</a
+              >
+              <a href="/services.html" class="hover:text-[#e9fff4] transition">
+                Mental Health Services
+              </a>
+              <a href="/blogs.html" class="hover:text-[#e9fff4] transition">
+                Mental Health Blogs
+              </a>
+              <a href="/contact.html" class="hover:text-[#e9fff4] transition">
+                Contact
+              </a>
+            </nav>
+
+            <!-- Header CTA & Mobile Menu Trigger -->
+            <div class="flex items-center gap-2 shrink-0">
+              <div class="hidden sm:block">
+                <a href="/booking.html" class="reliva-btn">
+                  <span class="reliva-btn__label">Book An Appointment</span>
+                  <i
+                    class="ph-bold ph-arrow-up-right reliva-btn__arrow"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+
+              <button
+                id="menu-btn"
+                type="button"
+                aria-label="Toggle Menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 transition"
+              >
+                <i id="icon-hamburger" class="ph ph-list text-2xl"></i>
+                <i id="icon-close" class="ph ph-x text-2xl hidden"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Dropdown -->
+          <div
+            id="mobile-menu"
+            class="hidden lg:hidden px-5 sm:px-6 py-5 space-y-3 bg-[#2c1836]/95 backdrop-blur-md border-t border-white/10 text-[15px] font-medium text-white/95 rounded-b-[16px]"
+          >
+            <a
+              href="/index.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Home
+            </a>
+            <a
+              href="/about.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              About Us
+            </a>
+            <a
+              href="/services.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Mental Health Services
+            </a>
+            <a
+              href="/blogs.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Mental Health Blogs
+            </a>
+            <a
+              href="/contact.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Contact
+            </a>
+            <div class="pt-3">
+              <a
+                href="tel:+9779800000000"
+                class="reliva-btn reliva-btn--mint w-full"
+              >
+                <span class="reliva-btn__label">Click to Call</span>
+                <i
+                  class="ph-bold ph-arrow-up-right reliva-btn__arrow"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <!-- Hero Content -->
+        <div
+          class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 pt-10 sm:pt-14 pb-12 sm:pb-16 flex-1 flex flex-col justify-center"
+        >
+          <span
+            class="sora text-[56px] font-semibold leading-[67px] text-white tracking-tight"
+          >
+            Our Services
+          </span>
+          <span class="lato text-[17px] text-normal leading-[20px] mt-5"
+            >Home / Services</span
+          >
+        </div>
+      </section>
+    </div>
+
+    <!-- services -->
+    <section class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px]">
+      <div class="max-w-7xl mx-auto px-4 py-16 sm:py-24">
+        <!-- cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 1. Anxiety Disorder Treatment -->
+          <article
+            class="anim-up delay-1 group relative rounded-[20px] bg-[#fff] p-7 sm:p-8 min-h-[420px] flex flex-col justify-between overflow-hidden transition-colors duration-500"
+          >
+            <!-- Hover Image + #463C53 Overlay (glides up from bottom) -->
+            <div
+              class="service-hover-media absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-none z-0"
+            >
+              <img
+                src="/assets/service1.jpg"
+                alt="Anxiety Disorder Treatment"
+                class="w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-[#463C53]/70"></div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="relative z-10">
+              <div
+                class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center mb-6 transition-colors duration-300"
+              >
+                <i class="ph ph-brain text-xl" aria-hidden="true"></i>
+              </div>
+
+              <h3
+                class="sora text-[20px] font-semibold text-[#23192d] group-hover:text-white mb-4 transition-colors duration-300"
+              >
+                Anxiety Disorder Treatment
+              </h3>
+            </div>
+
+            <div class="relative z-10 pt-6">
+              <div
+                class="h-px w-full bg-[#2c1e31]/10 group-hover:bg-white/15 mb-5 transition-colors duration-300"
+              ></div>
+              <p
+                class="lato text-[17px] leading-[24px] text-[#656562] group-hover:text-white transition-colors duration-300 line-clamp-2"
+              >
+                Support for persistent worry, fear, and unease through tailored
+                therapy and psychiatric care matched to your symptoms.
+              </p>
+              <a
+                href="/services.html#anxiety"
+                class="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold text-[#23192d] group-hover:text-white transition-colors duration-300"
+              >
+                <span>Read More</span>
+                <i
+                  class="ph-bold ph-arrow-up-right text-md"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+          <!-- 2. Depression Treatment -->
+          <article
+            class="anim-up delay-1 group relative rounded-[20px] bg-[#fff] p-7 sm:p-8 min-h-[420px] flex flex-col justify-between overflow-hidden transition-colors duration-500"
+          >
+            <!-- Hover Image + #463C53 Overlay (glides up from bottom) -->
+            <div
+              class="service-hover-media absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-none z-0"
+            >
+              <img
+                src="/assets/service2.jpg"
+                alt="Depression Treatment"
+                class="w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-[#463C53]/70"></div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="relative z-10">
+              <div
+                class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center mb-6 transition-colors duration-300"
+              >
+                <i class="ph ph-sun-horizon text-xl" aria-hidden="true"></i>
+              </div>
+
+              <h3
+                class="sora text-[20px] font-semibold text-[#23192d] group-hover:text-white mb-4 transition-colors duration-300"
+              >
+                Depression Treatment
+              </h3>
+            </div>
+
+            <div class="relative z-10 pt-6">
+              <div
+                class="h-px w-full bg-[#2c1e31]/10 group-hover:bg-white/15 mb-5 transition-colors duration-300"
+              ></div>
+              <p
+                class="lato text-[17px] leading-[24px] text-[#656562] group-hover:text-white transition-colors duration-300 line-clamp-2"
+              >
+                Compassionate care for ongoing sadness, low energy, and loss of
+                interest through therapy and medication.
+              </p>
+              <a
+                href="/services.html#depression"
+                class="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold text-[#23192d] group-hover:text-white transition-colors duration-300"
+              >
+                <span>Read More</span>
+                <i
+                  class="ph-bold ph-arrow-up-right text-md"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Bipolar Disorder Treatment -->
+          <article
+            class="anim-up delay-2 group relative rounded-[20px] bg-[#fff] p-7 sm:p-8 min-h-[420px] flex flex-col justify-between overflow-hidden transition-colors duration-500"
+          >
+            <!-- Hover Image + #463C53 Overlay (glides up from bottom) -->
+            <div
+              class="service-hover-media absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-none z-0"
+            >
+              <img
+                src="/assets/service3.jpg"
+                alt="Bipolar Disorder Treatment"
+                class="w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-[#463C53]/70"></div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="relative z-10">
+              <div
+                class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center mb-6 transition-colors duration-300"
+              >
+                <i class="ph ph-ruler text-xl" aria-hidden="true"></i>
+              </div>
+
+              <h3
+                class="sora text-[20px] font-semibold text-[#23192d] group-hover:text-white mb-4 transition-colors duration-300"
+              >
+                Bipolar Disorder Treatment
+              </h3>
+            </div>
+
+            <div class="relative z-10 pt-6">
+              <div
+                class="h-px w-full bg-[#2c1e31]/10 group-hover:bg-white/15 mb-5 transition-colors duration-300"
+              ></div>
+              <p
+                class="lato text-[17px] leading-[24px] text-[#656562] group-hover:text-white transition-colors duration-300 line-clamp-2"
+              >
+                Structured mood stabilization combining medication management
+                and therapy for manic and depressive shifts.
+              </p>
+              <a
+                href="/services.html#bipolar"
+                class="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold text-[#23192d] group-hover:text-white transition-colors duration-300"
+              >
+                <span>Read More</span>
+                <i
+                  class="ph-bold ph-arrow-up-right text-md"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. OCD Treatment -->
+          <article
+            class="anim-up delay-2 group relative rounded-[20px] bg-[#fff] p-7 sm:p-8 min-h-[420px] flex flex-col justify-between overflow-hidden transition-colors duration-500"
+          >
+            <!-- Hover Image + #463C53 Overlay (glides up from bottom) -->
+            <div
+              class="service-hover-media absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-none z-0"
+            >
+              <img
+                src="/assets/service4.jpg"
+                alt="OCD Treatment"
+                class="w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-[#463C53]/70"></div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="relative z-10">
+              <div
+                class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center mb-6 transition-colors duration-300"
+              >
+                <i class="ph ph-link-break text-xl" aria-hidden="true"></i>
+              </div>
+
+              <h3
+                class="sora text-[20px] font-semibold text-[#23192d] group-hover:text-white mb-4 transition-colors duration-300"
+              >
+                OCD Treatment
+              </h3>
+            </div>
+
+            <div class="relative z-10 pt-6">
+              <div
+                class="h-px w-full bg-[#2c1e31]/10 group-hover:bg-white/15 mb-5 transition-colors duration-300"
+              ></div>
+              <p
+                class="lato text-[17px] leading-[24px] text-[#656562] group-hover:text-white transition-colors duration-300 line-clamp-2"
+              >
+                Targeted clinical support for recurring intrusive thoughts and
+                repetitive compulsive behaviors.
+              </p>
+              <a
+                href="/services.html#ocd"
+                class="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold text-[#23192d] group-hover:text-white transition-colors duration-300"
+              >
+                <span>Read More</span>
+                <i
+                  class="ph-bold ph-arrow-up-right text-md"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Schizophrenia / Psychosis Treatment -->
+          <article
+            class="anim-up delay-3 group relative rounded-[20px] bg-[#fff] p-7 sm:p-8 min-h-[420px] flex flex-col justify-between overflow-hidden transition-colors duration-500"
+          >
+            <!-- Hover Image + #463C53 Overlay (glides up from bottom) -->
+            <div
+              class="service-hover-media absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-none z-0"
+            >
+              <img
+                src="/assets/service5.jpg"
+                alt="Schizophrenia / Psychosis Treatment"
+                class="w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-[#463C53]/70"></div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="relative z-10">
+              <div
+                class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center mb-6 transition-colors duration-300"
+              >
+                <i class="ph ph-compass-rose text-xl" aria-hidden="true"></i>
+              </div>
+
+              <h3
+                class="sora text-[20px] font-semibold text-[#23192d] group-hover:text-white mb-4 transition-colors duration-300"
+              >
+                Schizophrenia / Psychosis Treatment
+              </h3>
+            </div>
+
+            <div class="relative z-10 pt-6">
+              <div
+                class="h-px w-full bg-[#2c1e31]/10 group-hover:bg-white/15 mb-5 transition-colors duration-300"
+              ></div>
+              <p
+                class="lato text-[17px] leading-[24px] text-[#656562] group-hover:text-white transition-colors duration-300 line-clamp-2"
+              >
+                Steady psychiatric care helping manage hallucinations,
+                disordered thinking, and daily functioning.
+              </p>
+              <a
+                href="/services.html#psychosis"
+                class="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold text-[#23192d] group-hover:text-white transition-colors duration-300"
+              >
+                <span>Read More</span>
+                <i
+                  class="ph-bold ph-arrow-up-right text-md"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Addiction Treatment -->
+          <article
+            class="anim-up delay-3 group relative rounded-[20px] bg-[#fff] p-7 sm:p-8 min-h-[420px] flex flex-col justify-between overflow-hidden transition-colors duration-500"
+          >
+            <!-- Hover Image + #463C53 Overlay (glides up from bottom) -->
+            <div
+              class="service-hover-media absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-none z-0"
+            >
+              <img
+                src="/assets/service6.jpg"
+                alt="Addiction Treatment"
+                class="w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-[#463C53]/70"></div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="relative z-10">
+              <div
+                class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center mb-6 transition-colors duration-300"
+              >
+                <i class="ph ph-plant text-xl" aria-hidden="true"></i>
+              </div>
+
+              <h3
+                class="sora text-[20px] font-semibold text-[#23192d] group-hover:text-white mb-4 transition-colors duration-300"
+              >
+                Addiction Treatment
+              </h3>
+            </div>
+
+            <div class="relative z-10 pt-6">
+              <div
+                class="h-px w-full bg-[#2c1e31]/10 group-hover:bg-white/15 mb-5 transition-colors duration-300"
+              ></div>
+              <p
+                class="lato text-[17px] leading-[24px] text-[#656562] group-hover:text-white transition-colors duration-300 line-clamp-2"
+              >
+                Non-judgmental clinical support for substance or behavioral
+                patterns toward lasting recovery.
+              </p>
+              <a
+                href="/services.html#addiction"
+                class="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold text-[#23192d] group-hover:text-white transition-colors duration-300"
+              >
+                <span>Read More</span>
+                <i
+                  class="ph-bold ph-arrow-up-right text-md"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- why choose us -->
+    <section
+      class="bg-white max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px]"
+    >
+      <div class="max-w-7xl mx-auto px-4 py-16 sm:py-24">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start"
+        >
+          <!-- Left Column: Dotted Graphic + Large Image + Overlapping Smaller Image -->
+          <div class="lg:col-span-6 relative pb-10 sm:pb-12 pl-0 sm:pl-6">
+            <!-- Dotted Graphic Pattern Behind Images -->
+            <div
+              aria-hidden="true"
+              class="hidden sm:block w-36 h-28 opacity-50 text-[#463C53] absolute top-10 left-20 z-0 pointer-events-none"
+              style="
+                background-image: radial-gradient(
+                  currentColor 1.75px,
+                  transparent 1.75px
+                );
+                background-size: 12px 12px;
+              "
+            ></div>
+
+            <div class="relative z-10">
+              <!-- Large Main Image -->
+              <div
+                class="anim-up delay-1 ml-auto w-[84%] sm:h-[30%] sm:w-[80%] rounded-[20px] overflow-hidden h-[390px] sm:h-[470px] bg-[#fbf2ea]"
+              >
+                <img
+                  src="./assets/image-white.jpeg"
+                  alt="Psychiatrist conducting a calm consultation session"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+
+              <!-- Smaller Overlapping Image -->
+              <div
+                class="anim-up delay-2 w-[54%] sm:h-[40%] sm:w-[55%] rounded-[20px] overflow-hidden h-48 sm:h-56 bg-[#fbf2ea] border-[5px] border-white -mt-28 sm:-mt-52 relative z-20"
+              >
+                <img
+                  src="./assets/why-chooseus-2.jpg"
+                  alt="Client speaking openly during a therapy session"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Heading, Metric Card, Approach & Progress -->
+          <div class="lg:col-span-6">
+            <!-- Pill Badge -->
+            <div
+              class="anim-up delay-1 w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#fff] border border-[#2c1e31]/12 text-[14px] font-medium text-[#352a44] mb-5 sora"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#352a44]"></span>
+              <span>Why Choose Us</span>
+            </div>
+
+            <!-- Heading -->
+            <h2
+              data-letter-animate
+              class="sora text-3xl sm:text-4xl lg:text-[46px] font-semibold leading-tight lg:leading-[52px] tracking-[-0.02em] text-[#281e34] mb-4"
+            >
+              Personalized care design<br />
+              for real life progress
+            </h2>
+
+            <!-- Intro Copy -->
+            <p
+              class="anim-up delay-2 lato text-[15px] sm:text-[17px] leading-[26px] text-[#656562] mb-8 max-w-xl"
+            >
+              Our tailored therapy plans, evidence-based techniques, &amp;
+              supportive environment ensure that you gain practical tools to
+              navigate challenges.
+            </p>
+
+            <!-- Split Row: Left Cream Metric Card + Right Approach & Progress -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-12 gap-6 lg:gap-7 items-center"
+            >
+              <!-- Cream Goal Metric Card -->
+              <div
+                class="anim-up delay-2 sm:col-span-5 rounded-[20px] bg-[#fbf2ea] px-6 py-7 text-center flex flex-col items-center justify-between min-h-[290px]"
+              >
+                <div
+                  data-count="90"
+                  data-suffix="%"
+                  class="sora text-[40px] sm:text-[42px] font-semibold leading-none text-[#281e34] tabular-nums"
+                >
+                  0
+                </div>
+
+                <p
+                  class="sora text-[17px] font-semibold leading-[23px] text-[#352a44]"
+                >
+                  Client Achieves<br />
+                  Initial Goals
+                </p>
+
+                <hr class="w-full border-0 border-t border-[#2c1e31]/10" />
+
+                <!-- Stacked Client Avatars -->
+                <div class="flex items-center justify-center -space-x-2">
+                  <img
+                    src="./assets/author-1.jpg"
+                    alt="Client avatar"
+                    class="w-11 h-11 rounded-full object-cover border-2 border-[#fbf2ea] bg-[#e8dccf]"
+                  />
+                  <img
+                    src="./assets/author-2.jpg"
+                    alt="Client avatar"
+                    class="w-11 h-11 rounded-full object-cover border-2 border-[#fbf2ea] bg-[#e8dccf]"
+                  />
+                  <img
+                    src="./assets/author-1.jpg"
+                    alt="Client avatar"
+                    class="w-11 h-11 rounded-full object-cover border-2 border-[#fbf2ea] bg-[#e8dccf]"
+                  />
+                  <img
+                    src="./assets/author-2.jpg"
+                    alt="Client avatar"
+                    class="w-11 h-11 rounded-full object-cover border-2 border-[#fbf2ea] bg-[#e8dccf]"
+                  />
+                </div>
+              </div>
+
+              <!-- Right Feature Block + Progress Bar + CTA -->
+              <div
+                class="anim-up delay-3 sm:col-span-7 flex flex-col justify-between"
+              >
+                <div class="flex items-start gap-4 mb-5">
+                  <div
+                    class="w-14 h-14 rounded-full bg-[#E9FFF4] text-[#2c1e31] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph ph-database text-2xl"></i>
+                  </div>
+
+                  <div>
+                    <h3
+                      class="sora text-[20px] font-semibold text-[#281e34] mb-1.5"
+                    >
+                      Evidence Based Approach
+                    </h3>
+                    <p class="lato text-[17px] leading-[24px] text-[#656562]">
+                      We understand that every individual&apos;s journey is
+                      unique.
+                    </p>
+                  </div>
+                </div>
+
+                <hr class="border-0 border-t border-[#2c1e31]/10 mb-5" />
+
+                <!-- Progress Bar -->
+                <div class="mb-6">
+                  <div
+                    class="flex items-center justify-between text-[17px] mb-2.5"
+                  >
+                    <span class="sora font-semibold text-[#281e34]">
+                      Emotional Wellness
+                    </span>
+                    <span
+                      class="sora font-semibold text-[#281e34] tabular-nums"
+                    >
+                      90%
+                    </span>
+                  </div>
+                  <div
+                    class="w-full h-1.5 rounded-full bg-[#fbf2ea] overflow-hidden"
+                  >
+                    <div
+                      class="h-full w-[90%] rounded-full bg-[#32243E] transition-all duration-700"
+                    ></div>
+                  </div>
+                </div>
+
+                <!-- Primary Button -->
+                <div>
+                  <a href="#services" class="reliva-btn">
+                    <span>Learn More</span>
+                    <i
+                      class="ph-bold ph-arrow-up-right reliva-btn__arrow"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section class="py-16 sm:py-24 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start"
+        >
+          <!-- Left Column: Badge, Heading, Intro & Single Clean Image -->
+          <div class="lg:col-span-6 flex flex-col">
+            <div
+              class="anim-up delay-1 w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FBF2EA] border border-[#EDE4DE] text-[14px] font-medium text-[#352a44] mb-5 sora"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#352a44]"></span>
+              <span>Frequently Asked Questions</span>
+            </div>
+
+            <h2
+              data-letter-animate
+              class="sora text-3xl sm:text-4xl lg:text-[48px] font-semibold leading-tight lg:leading-[58px] tracking-[-0.02em] text-[#281e34] mb-5"
+            >
+              Helping you understand our therapy process
+            </h2>
+
+            <p
+              class="anim-up delay-2 lato max-w-2xl mx-auto text-[15px] sm:text-[17px] font-normal leading-[27px] text-[#656562] mb-10"
+            >
+              Explore common questions about appointments, privacy, and
+              treatment approaches with Dr. Kenison Shrestha.
+            </p>
+
+            <!-- Single Image -->
+            <div
+              class="anim-up delay-3 w-full max-w-[460px] rounded-[20px] overflow-hidden bg-[#FBF2EA]"
+            >
+              <img
+                src="./assets/faq.jpg"
+                alt="Confidential psychiatric and therapy consultation"
+                class="w-full h-[220px] sm:h-[300px] object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Right Column: Smooth Accordion  -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-faq-accordion>
+            <!-- Item 1 (Open by default) -->
+            <div
+              class="faq-item anim-up delay-1 is-open rounded-[16px] bg-white overflow-hidden transition-colors duration-300"
+            >
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+                aria-expanded="true"
+              >
+                <span class="lato text-[20px] font-semibold text-[#352a44]">
+                  Is therapy only for serious mental health conditions?
+                </span>
+                <span
+                  class="faq-icon shrink-0 w-8 h-8 rounded-full bg-[#FBF2EA] text-[#281e34] flex items-center justify-center text-lg font-medium select-none transition-colors duration-300"
+                  aria-hidden="true"
+                >
+                  &minus;
+                </span>
+              </button>
+
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <div
+                    class="px-6 pb-6 pt-1 lato text-[16px] leading-[25px] text-[#656562]"
+                  >
+                    <p class="mb-3">
+                      No. Therapy and psychiatric consultation are not only for
+                      severe conditions—many people reach out during periods of
+                      chronic stress, burnout, life transitions, relationship
+                      strain, or difficulty sleeping.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div
+              class="faq-item anim-up delay-1 rounded-[16px] bg-white overflow-hidden transition-colors duration-300"
+            >
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span class="lato text-[20px] font-semibold text-[#352a44]">
+                  What conditions and approaches are covered at the clinic?
+                </span>
+                <span
+                  class="faq-icon shrink-0 w-8 h-8 rounded-full bg-[#FBF2EA] text-[#281e34] flex items-center justify-center text-lg font-medium select-none transition-colors duration-300"
+                  aria-hidden="true"
+                >
+                  +
+                </span>
+              </button>
+
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <div
+                    class="px-6 pb-6 pt-1 lato text-[16px] leading-[25px] text-[#656562]"
+                  >
+                    <p>
+                      Care is personalized and evidence-based, covering anxiety
+                      disorders, depression, bipolar disorder, OCD,
+                      schizophrenia or psychosis, and addiction—combining
+                      therapy, psychiatric evaluation, and medication management
+                      when appropriate.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div
+              class="faq-item anim-up delay-2 rounded-[16px] bg-white overflow-hidden transition-colors duration-300"
+            >
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span class="lato text-[20px] font-semibold text-[#352a44]">
+                  How do I know if therapy or psychiatric care is right for me?
+                </span>
+                <span
+                  class="faq-icon shrink-0 w-8 h-8 rounded-full bg-[#FBF2EA] text-[#281e34] flex items-center justify-center text-lg font-medium select-none transition-colors duration-300"
+                  aria-hidden="true"
+                >
+                  +
+                </span>
+              </button>
+
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <div
+                    class="px-6 pb-6 pt-1 lato text-[16px] leading-[25px] text-[#656562]"
+                  >
+                    <p>
+                      If persistent worry, low mood, mood swings, intrusive
+                      thoughts, or stress are affecting your sleep, work, focus,
+                      or relationships, an initial assessment can help clarify
+                      what kind of support will serve you best.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div
+              class="faq-item anim-up delay-2 rounded-[16px] bg-white overflow-hidden transition-colors duration-300"
+            >
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span class="lato text-[20px] font-semibold text-[#352a44]">
+                  Is everything discussed in sessions kept confidential?
+                </span>
+                <span
+                  class="faq-icon shrink-0 w-8 h-8 rounded-full bg-[#FBF2EA] text-[#281e34] flex items-center justify-center text-lg font-medium select-none transition-colors duration-300"
+                  aria-hidden="true"
+                >
+                  +
+                </span>
+              </button>
+
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <div
+                    class="px-6 pb-6 pt-1 lato text-[16px] leading-[25px] text-[#656562]"
+                  >
+                    <p>
+                      Yes. Sessions are conducted in a private, respectful
+                      environment with strict clinical confidentiality, except
+                      in rare safety circumstances required by law or clinical
+                      duty of care.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div
+              class="faq-item anim-up delay-3 rounded-[16px] bg-white overflow-hidden transition-colors duration-300"
+            >
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span class="lato text-[20px] font-semibold text-[#352a44]">
+                  What should I expect during my first session?
+                </span>
+                <span
+                  class="faq-icon shrink-0 w-8 h-8 rounded-full bg-[#FBF2EA] text-[#281e34] flex items-center justify-center text-lg font-medium select-none transition-colors duration-300"
+                  aria-hidden="true"
+                >
+                  +
+                </span>
+              </button>
+
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <div
+                    class="px-6 pb-6 pt-1 lato text-[16px] leading-[25px] text-[#656562]"
+                  >
+                    <p>
+                      Your first session focuses on listening—understanding what
+                      brought you in, your current symptoms and background, and
+                      your goals so a tailored plan can be mapped out together
+                      at a comfortable pace.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonials -->
+    <section
+      class="relative bg-white max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] overflow-hidden"
+    >
+      <!-- Subtle Dotted World Map Overlay -->
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 z-0 bg-center bg-no-repeat bg-cover opacity-[0.02]"
+        style="background-image: url(&quot;./assets/testi-bg.png&quot;)"
+      ></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 py-16 sm:py-24">
+        <!-- Top Header Row: Left Badge + Heading, Right Intro + Actions -->
+        <div
+          class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 lg:mb-14"
+        >
+          <div class="max-w-2xl">
+            <!-- Pill Badge -->
+            <div
+              class="anim-up delay-1 w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#2c1e31]/12 text-[14px] font-medium text-[#352a44] mb-5 sora shadow-[0_2px_10px_rgba(44,30,49,0.03)]"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#352a44]"></span>
+              <span>Our Testimonials</span>
+            </div>
+
+            <!-- Heading -->
+            <h2
+              data-letter-animate
+              class="sora text-3xl sm:text-4xl lg:text-[48px] font-semibold leading-tight lg:leading-[58px] tracking-[-0.02em] text-[#281e34]"
+            >
+              Real stories of healing and personal growth
+            </h2>
+          </div>
+
+          <!-- Right Summary & Rating Row -->
+          <div class="anim-up delay-2 max-w-md flex flex-col items-start">
+            <p
+              class="lato text-[15px] sm:text-[17px] font-normal leading-[26px] text-[#656562] mb-6"
+            >
+              Our clients’ journeys highlight the power of guidance, empathy,
+              &amp; structured support and achieving lasting emotional
+              well-being.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-5">
+              <a href="#contact" class="reliva-btn reliva-btn">
+                <span>View All Reviews</span>
+                <i
+                  class="ph-bold ph-arrow-up-right reliva-btn__arrow"
+                  aria-hidden="true"
+                ></i>
+              </a>
+
+              <!-- Google Rating Block -->
+              <div class="flex items-center gap-3">
+                <img src="./assets/icon-google.svg" alt="" />
+                <div>
+                  <div
+                    class="flex items-center gap-0.5 text-[#281e34] text-base mb-0.5"
+                    aria-label="4.9 out of 5 stars"
+                  >
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                  </div>
+                  <p
+                    class="sora text-[20px] font-semibold text-[#281e34] leading-tight"
+                  >
+                    4.9/5 Reviews
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Grid: Left Stat Card + Right Moving Testimonial Card -->
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch"
+        >
+          <!-- Left Dark Plum Metric Card -->
+          <div
+            class="anim-up delay-1 lg:col-span-4 rounded-[22px] bg-[#32243E] text-white p-7 sm:p-8 flex flex-col justify-between min-h-[340px] sm:min-h-[460px] shadow-[0_18px_40px_rgba(35,25,45,0.12)]"
+          >
+            <div>
+              <div
+                class="w-12 h-12 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center mb-8"
+                aria-hidden="true"
+              >
+                <i class="ph ph-sketch-logo text-xl"></i>
+              </div>
+
+              <div
+                data-count="12500"
+                data-suffix="+"
+                class="sora text-[38px] sm:text-[34px] font-semibold leading-tight tracking-tight text-white tabular-nums mb-2"
+              >
+                0
+              </div>
+
+              <p
+                class="lato text-[15px] sm:text-[20px] font-semibold text-white"
+              >
+                Hours of Guided Conversations
+              </p>
+            </div>
+
+            <div class="pt-8">
+              <hr class="border-0 border-t border-white/15 mb-6" />
+
+              <div class="flex items-center gap-3.5">
+                <div class="flex -space-x-2.5 shrink-0">
+                  <img
+                    src="./assets/author-1.jpg"
+                    alt="Client avatar"
+                    class="w-10 h-10 rounded-full object-cover border border-[#32243E] bg-[#463C53]"
+                  />
+                  <img
+                    src="./assets/author-2.jpg"
+                    alt="Client avatar"
+                    class="w-10 h-10 rounded-full object-cover border border-[#32243E] bg-[#463C53]"
+                  />
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] border border-[#32243E] flex items-center justify-center text-base font-bold"
+                    aria-hidden="true"
+                  >
+                    +
+                  </span>
+                </div>
+
+                <p class="lato text-[17px] leading-[20px] text-white">
+                  Safe space where clients<br />
+                  feel heard.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Cream Testimonial Carousel Card -->
+          <div
+            id="testimonial-carousel"
+            class="anim-up delay-2 lg:col-span-8 relative rounded-[22px] bg-[#FBF2EA] p-7 sm:p-10 lg:p-12 flex flex-col justify-between min-h-[340px] sm:min-h-[460px] overflow-hidden"
+          >
+            <!-- Decorative Quote Mark -->
+            <span
+              aria-hidden="true"
+              class="lato pointer-events-none select-none absolute -top-5 -right-2 sora text-[100px] sm:text-[200px] leading-none font-bold text-[#463C53]/5"
+            >
+              &ldquo;
+            </span>
+
+            <!-- Slides Container -->
+            <div class="relative z-10 flex-1 flex flex-col justify-between">
+              <!-- Slide 1 -->
+              <div
+                data-testimonial-slide
+                class="flex-1 flex flex-col justify-between transition-all duration-300 ease-out opacity-100 translate-x-0"
+              >
+                <div class="flex flex-col justify-between flex-1">
+                  <div
+                    class="flex items-center gap-1 text-[#281e34] bg-white w-fit py-1.5 px-3 rounded text-sm"
+                    aria-label="5 out of 5 stars"
+                  >
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                  </div>
+
+                  <blockquote
+                    class="sora text-[18px] sm:text-[21px] font-semibold leading-[30px] sm:leading-[35px] text-[#281e34] max-w-3xl"
+                  >
+                    &ldquo;Our family sessions helped us communicate openly and
+                    understand each other better. From the very first session
+                    setting healthier boundaries, I felt genuinely heard and
+                    understood. It created a safe space for honest
+                    conversations.&rdquo;
+                  </blockquote>
+                </div>
+
+                <div class="pt-6">
+                  <hr class="border-0 border-t border-[#2c1e31]/12 mb-6" />
+
+                  <div class="flex items-center gap-3 pr-24 sm:pr-28">
+                    <img
+                      src="./assets/author-1.jpg"
+                      alt="John Cena."
+                      class="w-16 h-16 rounded-full object-cover bg-[#e8dccf] shrink-0"
+                    />
+                    <div>
+                      <p
+                        class="sora text-[15px] sm:text-[20px] font-semibold text-[#352a44]"
+                      >
+                        John Cena
+                      </p>
+                      <p class="lato text-[13px] sm:text-[17px] text-[#656562]">
+                        Therapy &amp; Counselling Client
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div
+                data-testimonial-slide
+                class="flex-1 flex flex-col justify-between transition-all duration-300 ease-out opacity-100 translate-x-0"
+              >
+                <div class="flex flex-col justify-between flex-1">
+                  <div
+                    class="flex items-center gap-1 text-[#281e34] bg-white w-fit py-1.5 px-3 rounded text-sm"
+                    aria-label="5 out of 5 stars"
+                  >
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                    <i class="ph-fill ph-star" aria-hidden="true"></i>
+                  </div>
+
+                  <blockquote
+                    class="sora text-[18px] sm:text-[21px] font-semibold leading-[30px] sm:leading-[35px] text-[#281e34] max-w-3xl"
+                  >
+                    &ldquo;Our family sessions helped us communicate openly and
+                    understand each other better. From the very first session
+                    setting healthier boundaries, I felt genuinely heard and
+                    understood. It created a safe space for honest
+                    conversations.&rdquo;
+                  </blockquote>
+                </div>
+
+                <div class="pt-6">
+                  <hr class="border-0 border-t border-[#2c1e31]/12 mb-6" />
+
+                  <div class="flex items-center gap-3 pr-24 sm:pr-28">
+                    <img
+                      src="./assets/author-2.jpg"
+                      alt="John Cena."
+                      class="w-16 h-16 rounded-full object-cover bg-[#e8dccf] shrink-0"
+                    />
+                    <div>
+                      <p
+                        class="sora text-[15px] sm:text-[20px] font-semibold text-[#352a44]"
+                      >
+                        Olivia D.
+                      </p>
+                      <p class="lato text-[13px] sm:text-[17px] text-[#656562]">
+                        Therapy &amp; Counselling Client
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Fixed Bottom-Right Arrow Controls -->
+            <div
+              class="relative z-20 -mt-11 self-end flex items-center gap-2.5 shrink-0"
+            >
+              <button
+                type="button"
+                id="prev-testimonial"
+                aria-label="Previous testimonial"
+                class="w-14 h-14 rounded-full bg-[#FBF2EA] hover:bg-[#32243E] text-[#281e34] hover:text-white border border-[#2c1e31]/15 flex items-center justify-center transition-colors duration-300 cursor-pointer"
+              >
+                <i class="ph-bold ph-arrow-left text-xl" aria-hidden="true"></i>
+              </button>
+              <button
+                type="button"
+                id="next-testimonial"
+                aria-label="Next testimonial"
+                class="w-14 h-14 rounded-full bg-[#FBF2EA] hover:bg-[#32243E] text-[#281e34] hover:text-white border border-[#2c1e31]/15 flex items-center justify-center transition-colors duration-300 cursor-pointer"
+              >
+                <i
+                  class="ph-bold ph-arrow-right text-xl"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="mx-2">
+      <footer
+        class="bg-[#32243E] text-white max-w-[101rem] mx-auto my-4 md:my-6 rounded-[24px] px-4 sm:px-6 pt-14 sm:pt-16 pb-8 shadow-[0_18px_40px_rgba(35,25,45,0.14)]"
+      >
+        <div class="max-w-7xl mx-auto">
+          <!-- Top Row: Brand/Intro, Our Services, Quick Links, Contact Information -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12"
+          >
+            <!-- Column 1: Brand, Intro & Socials -->
+            <div class="lg:col-span-3 flex flex-col gap-5 min-w-0">
+              <a
+                href="/index.html"
+                class="flex items-center gap-3.5 group min-w-0"
+              >
+                <div
+                  class="hidden sm:block sm:w-14 sm:h-14 rounded-full shrink-0 overflow-hidden transition-transform duration-300 group-hover:scale-105"
+                >
+                  <img
+                    src="./assets/logo.jpg"
+                    alt="Dr. Kenison Shrestha"
+                    class="w-full h-full rounded-full object-cover object-top"
+                  />
+                </div>
+                <div class="leading-snug min-w-0">
+                  <span
+                    class="block text-[18px] sm:text-[20px] font-semibold tracking-tight text-white lato"
+                  >
+                    Dr. Kenison Shrestha
+                  </span>
+                  <span
+                    class="block text-[13px] sm:text-[14px] font-normal tracking-normal text-white/80 sora mt-0.5"
+                  >
+                    Consultant Psychiatrist
+                  </span>
+                </div>
+              </a>
+
+              <p
+                class="lato text-[16px] sm:text-[17px] leading-[26px] text-white/90 break-words"
+              >
+                We provide compassionate, evidence-based therapy and psychiatric
+                care to support emotional well-being &amp; personal growth.
+              </p>
+
+              <div class="pt-2 space-y-3">
+                <p
+                  class="sora text-[18px] sm:text-[20px] font-semibold text-white"
+                >
+                  Follow Us on Socials:
+                </p>
+                <div class="flex items-center gap-2.5 flex-wrap">
+                  <a
+                    href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-facebook-logo text-xl"></i>
+                  </a>
+                  <a
+                    href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-instagram-logo text-xl"></i>
+                  </a>
+                  <a
+                    href="https://youtube.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-youtube-logo text-xl"></i>
+                  </a>
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-linkedin-logo text-xl"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 2: Our Services -->
+            <div class="lg:col-span-3 space-y-6">
+              <h3
+                class="sora text-[20px] font-semibold text-white leading-[30px]"
+              >
+                Our Services
+              </h3>
+              <ul class="space-y-4 lato text-[17px] text-white">
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Psychiatric Consultation
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Individual Therapy
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Stress &amp; Anxiety Care
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Online Consultation
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Family &amp; Counselling Support
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Quick Links -->
+            <div class="lg:col-span-3 space-y-6">
+              <h3
+                class="sora text-[20px] font-semibold text-white leading-[30px]"
+              >
+                Quick Links
+              </h3>
+              <ul class="space-y-4 lato text-[17px] text-white">
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/index.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Home
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/about.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    About Us
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/services.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Services
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/blogs.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Blog
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/contact.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Contact Us
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Phone, Email & OPD Days -->
+            <div class="lg:col-span-3 space-y-6">
+              <h3
+                class="sora text-[20px] font-semibold text-white leading-[30px]"
+              >
+                Contact Information
+              </h3>
+
+              <div class="space-y-4 lato">
+                <div class="flex items-start gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph-bold ph-phone text-lg"></i>
+                  </span>
+                  <div>
+                    <p class="text-white text-[17px]">Phone Number</p>
+                    <p class="text-[18px] font-semibold text-white">
+                      <a href="tel:9851096229" class="hover:text-[#E9FFF4]">
+                        9851096229
+                      </a>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph-bold ph-envelope text-lg"></i>
+                  </span>
+                  <div>
+                    <p class="text-white text-[17px]">Email Address</p>
+                    <a
+                      href="mailto:info@relivaclinic.com"
+                      class="text-[18px] font-semibold text-white hover:text-[#E9FFF4] transition-colors"
+                    >
+                      info@relivaclinic.com
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph-bold ph-calendar-check text-lg"></i>
+                  </span>
+                  <div>
+                    <p class="text-white text-[17px]">OPD Days</p>
+                    <p class="text-[18px] font-semibold text-[#E9FFF4]">
+                      Sunday &ndash; Saturday
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Row: Clinic Shifts in Glass Cards -->
+          <div class="border-t border-white/15 py-7">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lato">
+              <!-- Glass Card 1: Morning OPD -->
+              <a
+                href="https://karunyahealthnepal.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative rounded-[20px] bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-5 sm:p-6 flex flex-col justify-between gap-4 min-h-[165px] transition-colors duration-300"
+              >
+                <!-- Top Row: Label + White Logo Badge -->
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p
+                      class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
+                    >
+                      Morning OPD
+                    </p>
+                    <p class="text-[17px] font-medium text-white leading-snug">
+                      Karunya Health Care Pvt. Ltd.
+                    </p>
+                  </div>
+
+                  <div
+                    class="w-20 h-20 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300"
+                  >
+                    <img
+                      src="./assets/logo_KHN.png"
+                      alt="Karunya Health Care Logo"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                </div>
+
+                <!-- Bottom Details -->
+                <div class="space-y-0.5">
+                  <p class="text-white/80 text-[15px] font-normal">
+                    Mahalaxmisthan, Lalitpur
+                  </p>
+                  <p class="text-white/80 text-[15px] font-normal">
+                    9765024111
+                  </p>
+                </div>
+              </a>
+
+              <!-- Glass Card 2: Afternoon OPD -->
+              <a
+                href="https://expertclinicnepal.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative rounded-[20px] bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-5 sm:p-6 flex flex-col justify-between gap-4 min-h-[165px] transition-colors duration-300"
+              >
+                <!-- Top Row: Label + White Logo Badge -->
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p
+                      class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
+                    >
+                      Afternoon OPD
+                    </p>
+                    <p class="text-[17px] font-medium text-white leading-snug">
+                      Expert Clinic
+                    </p>
+                  </div>
+
+                  <div
+                    class="w-20 h-20 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300"
+                  >
+                    <img
+                      src="./assets/expert-clinic.png"
+                      alt="Expert Clinic Logo"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                </div>
+
+                <!-- Bottom Details -->
+                <div class="space-y-0.5">
+                  <p class="text-white/80 text-[15px] font-normal">
+                    Lagankhel, Lalitpur
+                  </p>
+                  <p class="text-white/80 text-[15px] font-normal">
+                    015453097 , 015453098 , 9861508888
+                  </p>
+                </div>
+              </a>
+
+              <!-- Glass Card 3: Online & In-Person OPD -->
+              <a
+                href="https://wa.me/9779851096229"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative rounded-[20px] bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-5 sm:p-6 flex flex-col justify-between gap-4 min-h-[165px] transition-colors duration-300"
+              >
+                <!-- Top Row: Label + White Logo Badge -->
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p
+                      class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
+                    >
+                      OPD Days &amp; Sessions
+                    </p>
+                    <p class="text-[17px] font-medium text-white leading-snug">
+                      Sunday &ndash; Saturday
+                    </p>
+                  </div>
+
+                  <div
+                    class="w-20 h-20 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300"
+                  >
+                    <img
+                      src="./assets/logo-reliva.png"
+                      alt="Reliva Logo"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                </div>
+
+                <!-- Bottom Details -->
+                <div class="space-y-0.5">
+                  <p class="text-white/80 text-[15px] font-normal">
+                    Online &amp; In-Person Sessions
+                  </p>
+                  <p class="text-white/80 text-[15px] font-normal">
+                    WhatsApp / Viber: 9851096229
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Copyright & Developer Credit -->
+          <div
+            class="border-t border-white/15 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left"
+          >
+            <p class="lato text-[12px] sm:text-[14px] text-white">
+              Copyright &copy; 2026 Reliva. All rights reserved.
+            </p>
+
+            <div
+              class="flex items-center gap-2 lato text-[12px] sm:text-[14px] text-white"
+            >
+              <span>Developed by</span>
+              <img
+                src="./assets/White-Logo.png"
+                alt="Developer logo"
+                class="h-7 w-auto object-contain shrink-0"
+              />
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./scripts/menu.js"></script>
+    <script src="./scripts/index.js"></script>
+    <script src="./scripts/video.js"></script>
+    <script src="./scripts/faq.js "></script>
+    <script src="./scripts/testimonial.js"></script>
+  </body>
+</html>

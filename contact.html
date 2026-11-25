@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <link rel="icon" href="./assets/logo.jpg" type="image/png" />
+    <title>Dr. Kenison Shrestha</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- navbar and hero section -->
+    <div class="mx-2">
+      <section
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] min-h-[60vh] relative flex flex-col justify-between text-white"
+      >
+        <!-- Background Photo & Gradient Wrapper -->
+        <div
+          class="absolute inset-0 rounded-[20px] overflow-hidden pointer-events-none"
+        >
+          <img
+            src="./assets/breadcrumbs.jpg"
+            alt="Mental Health Counseling Session"
+            class="w-full h-full object-cover object-top"
+          />
+
+          <!-- Plum / Purple Gradient Overlay -->
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                90deg,
+                #433950 0%,
+                rgba(67, 57, 80, 0.85) 35%,
+                rgba(67, 57, 80, 0) 90%,
+                rgba(67, 57, 80, 0) 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <!-- Sticky Navbar -->
+        <header
+          id="main-navbar"
+          class="sticky top-0 z-30 w-full border-b border-white/15 rounded-t-[20px] transition-all duration-300"
+        >
+          <div
+            class="max-w-[85rem] mx-auto px-5 sm:px-6 h-20 sm:h-28 flex items-center justify-between gap-4"
+          >
+            <!-- Brand -->
+            <a
+              href="/index.html"
+              class="flex items-center gap-3 shrink-0 group"
+            >
+              <div
+                class="hidden sm:block sm:w-14 sm:h-14 rounded-full shrink-0 overflow-hidden transition-transform duration-300 group-hover:scale-105"
+              >
+                <img
+                  src="./assets/logo.jpg"
+                  alt="Dr. Kenison Shrestha"
+                  class="w-full h-full rounded-full object-cover object-top"
+                />
+              </div>
+              <div class="leading-tight">
+                <span
+                  class="block text-[18px] sm:text-[20px] font-semibold tracking-tight text-white lato mb-0.5"
+                >
+                  Dr. Kenison Shrestha
+                </span>
+                <span
+                  class="block text-[13px] sm:text-[14px] font-normal tracking-normal text-white/80 sora mt-0.5"
+                >
+                  Consultant Psychiatrist
+                </span>
+              </div>
+            </a>
+            <!-- Nav Links -->
+            <nav
+              class="hidden lg:flex items-center gap-7 text-[16px] font-semibold leading-[19px] text-[#ffffff]"
+            >
+              <a href="/index.html" class="hover:text-[#e9fff4] transition"
+                >Home</a
+              >
+              <a href="/about.html" class="hover:text-[#e9fff4] transition"
+                >About</a
+              >
+              <a href="/services.html" class="hover:text-[#e9fff4] transition">
+                Mental Health Services
+              </a>
+              <a href="/blogs.html" class="hover:text-[#e9fff4] transition">
+                Mental Health Blogs
+              </a>
+              <a href="/contact.html" class="hover:text-[#e9fff4] transition">
+                Contact
+              </a>
+            </nav>
+
+            <!-- Header CTA & Mobile Menu Trigger -->
+            <div class="flex items-center gap-2 shrink-0">
+              <div class="hidden sm:block">
+                <a href="/booking.html" class="reliva-btn">
+                  <span class="reliva-btn__label">Book An Appointment</span>
+                  <i
+                    class="ph-bold ph-arrow-up-right reliva-btn__arrow"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+
+              <button
+                id="menu-btn"
+                type="button"
+                aria-label="Toggle Menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 transition"
+              >
+                <i id="icon-hamburger" class="ph ph-list text-2xl"></i>
+                <i id="icon-close" class="ph ph-x text-2xl hidden"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Dropdown -->
+          <div
+            id="mobile-menu"
+            class="hidden lg:hidden px-5 sm:px-6 py-5 space-y-3 bg-[#2c1836]/95 backdrop-blur-md border-t border-white/10 text-[15px] font-medium text-white/95 rounded-b-[16px]"
+          >
+            <a
+              href="/index.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Home
+            </a>
+            <a
+              href="/about.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              About Us
+            </a>
+            <a
+              href="/services.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Mental Health Services
+            </a>
+            <a
+              href="/blogs.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Mental Health Blogs
+            </a>
+            <a
+              href="/contact.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+            >
+              Contact
+            </a>
+            <div class="pt-3">
+              <a
+                href="tel:+9779800000000"
+                class="reliva-btn reliva-btn--mint w-full"
+              >
+                <span class="reliva-btn__label">Click to Call</span>
+                <i
+                  class="ph-bold ph-arrow-up-right reliva-btn__arrow"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <!-- Hero Content -->
+        <div
+          class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 pt-10 sm:pt-14 pb-12 sm:pb-16 flex-1 flex flex-col justify-center"
+        >
+          <span
+            class="sora text-[56px] font-semibold leading-[67px] text-white tracking-tight"
+          >
+            Contact us
+          </span>
+          <span class="lato text-[17px] text-normal leading-[20px] mt-5"
+            >Home / Contact us</span
+          >
+        </div>
+      </section>
+    </div>
+
+    <!-- contact -->
+    <section class="py-16 sm:py-24 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-stretch"
+        >
+          <!-- Left Column: Consultation Image + Glass Working Hours Card -->
+          <div
+            class="lg:col-span-6 relative rounded-[20px] overflow-hidden h-[660px] bg-[#32243E] flex flex-col anim-up delay-1"
+          >
+            <img
+              src="./assets/contact.jpeg"
+              alt="Consultation session with Dr. Kenison Shrestha"
+              class="absolute inset-0 w-full h-full object-cover pointer-events-none"
+            />
+            <div
+              aria-hidden="true"
+              class="absolute inset-0 bg-gradient-to-t from-[#23192d]/65 via-transparent to-transparent pointer-events-none"
+            ></div>
+            <!-- Glass Working Hours Overlay Card (Bottom + Left/Right Motion Only) -->
+            <div
+              class="reliva-card-drift-lr relative z-20 ml-6 sm:ml-8 mr-4 sm:mr-6 mb-6 sm:mb-7 mt-auto w-[300px] rounded-[10px] bg-white/[0.14] backdrop-blur-md p-5 sm:p-6 text-white"
+            >
+              <div class="flex items-center gap-2.5 mb-5">
+                <i
+                  class="ph-bold ph-clock text-2xl text-white"
+                  aria-hidden="true"
+                ></i>
+                <h3
+                  class="sora text-[18px] sm:text-[19px] font-semibold text-white"
+                >
+                  Working Hours
+                </h3>
+              </div>
+
+              <div class="space-y-3 lato text-[13px] sm:text-[15px] mb-6">
+                <div
+                  class="flex items-center justify-between gap-4 border-b border-white/15 pb-3"
+                >
+                  <span class="font-medium text-white">Sun &ndash; Sat:</span>
+                  <span class="font-semibold text-white tabular-nums"
+                    >09AM - 07PM</span
+                  >
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <span class="font-medium text-white">OPD Shifts:</span>
+                  <span class="font-semibold text-white"
+                    >Morning &amp; Afternoon</span
+                  >
+                </div>
+              </div>
+
+              <a href="tel:9851096229" class="reliva-btn--mint">
+                <span> Schedule Consultation </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form Card -->
+          <div
+            class="lg:col-span-6 rounded-[20px] bg-white p-7 sm:p-10 flex flex-col justify-between anim-up delay-2"
+          >
+            <!-- Pill Badge -->
+            <div
+              class="w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#2c1e31]/12 text-[14px] font-medium text-[#352a44] sora mb-4 md:mb-0"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#352a44]"></span>
+              <span>Contact Us</span>
+            </div>
+
+            <!-- Heading -->
+            <h2
+              data-letter-animate
+              class="sora text-3xl sm:text-4xl lg:text-[46px] font-semibold leading-tight lg:leading-[50px] tracking-[-0.02em] text-[#352a44] mb-4 md:mb-0"
+            >
+              Get in touch with us
+            </h2>
+
+            <!-- Intro Copy -->
+            <p
+              class="lato text-[15px] sm:text-[17px] leading-[25px] text-[#656562] max-w-xl mb-4 md:mb-0"
+            >
+              We provide compassionate, personalized counselling to help you
+              process challenges, rebuild confidence, and grow.
+            </p>
+
+            <!-- Form -->
+            <form action="#" method="POST" class="space-y-6 lato">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                <div>
+                  <label for="first-name" class="sr-only">First Name</label>
+                  <input
+                    id="first-name"
+                    name="first_name"
+                    type="text"
+                    required
+                    placeholder="First Name"
+                    class="w-full rounded-[10px] border border-[#EAE9EC] px-4 py-3.5 text-[15px] sm:text-[16px] text-[#281e34] placeholder:text-[#656562] focus:outline-none focus:border-[#463C53] focus:bg-white transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="last-name" class="sr-only">Last Name</label>
+                  <input
+                    id="last-name"
+                    name="last_name"
+                    type="text"
+                    required
+                    placeholder="Last Name"
+                    class="w-full rounded-[10px] border border-[#EAE9EC] px-4 py-3.5 text-[15px] sm:text-[16px] text-[#281e34] placeholder:text-[#656562] focus:outline-none focus:border-[#463C53] focus:bg-white transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                <div>
+                  <label for="phone-no" class="sr-only">Phone No.</label>
+                  <input
+                    id="phone-no"
+                    name="phone"
+                    type="tel"
+                    required
+                    placeholder="Phone No."
+                    class="w-full rounded-[10px] border border-[#EAE9EC] px-4 py-3.5 text-[15px] sm:text-[16px] text-[#281e34] placeholder:text-[#656562] focus:outline-none focus:border-[#463C53] focus:bg-white transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="email-address" class="sr-only"
+                    >E-mail Address</label
+                  >
+                  <input
+                    id="email-address"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="E-mail Address"
+                    class="w-full rounded-[10px] border border-[#EAE9EC] px-4 py-3.5 text-[15px] sm:text-[16px] text-[#281e34] placeholder:text-[#656562] focus:outline-none focus:border-[#463C53] focus:bg-white transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="sr-only"
+                  >Write Message Here...</label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Write Message Here..."
+                  class="w-full rounded-[10px] border border-[#EAE9EC] px-4 py-3.5 text-[15px] sm:text-[16px] text-[#281e34] placeholder:text-[#656562] focus:outline-none focus:border-[#463C53] focus:bg-white transition-colors resize-none"
+                ></textarea>
+              </div>
+
+              <div class="pt-2">
+                <button type="submit" class="reliva-btn">
+                  <span class="eliva-btn__label"> Send Message </span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- map -->
+    <section class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px]">
+      <div class="max-w-7xl mx-auto px-4 py-16 sm:py-24">
+        <!-- heading part -->
+        <div class="flex flex-col items-center text-center">
+          <!-- Pill Badge -->
+          <div
+            class="anim-up delay-1 w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#2c1e31]/12 text-[14px] font-medium text-[#352a44] mb-5 sora shadow-[0_2px_10px_rgba(44,30,49,0.03)]"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-[#352a44]"></span>
+            <span>Our Location</span>
+          </div>
+
+          <!-- Heading -->
+          <h2
+            data-letter-animate
+            class="sora text-3xl sm:text-4xl lg:text-[48px] font-semibold leading-tight lg:leading-[58px] tracking-[-0.02em] text-[#281e34] mb-5"
+          >
+            Visit our therapy centers
+          </h2>
+
+          <!-- Overview Paragraph -->
+          <p
+            class="anim-up delay-2 lato max-w-2xl mx-auto text-[15px] sm:text-[17px] font-normal leading-[27px] text-[#656562] mb-10"
+          >
+            Explore our clinic locations where our dedicated team provides
+            confidential, supportive care designed to help you achieve balance
+            and well-being.
+          </p>
+        </div>
+
+        <!-- Map Container + Floating Location Card -->
+        <div
+          class="anim-up delay-3 relative rounded-[20px] overflow-hidden bg-[#FBF2EA] h-[440px] sm:h-[560px]"
+        >
+          <!-- Interactive Google Map Embed -->
+          <iframe
+            title="Dr. Kenison Shrestha Clinic Location Map"
+            src="https://maps.google.com/maps?q=27.6695554,85.3222467&z=16&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+
+          <!-- Top-Left Floating Location Card -->
+          <div
+            class="hidden sm:block absolute top-4 left-4 z-10 w-[290px] rounded-[12px] bg-white p-4 text-[#281e34] shadow-[0_8px_24px_rgba(25,18,34,0.16)] border border-[#2c1e31]/10"
+          >
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3
+                class="sora text-[16px] font-semibold leading-snug text-[#281e34]"
+              >
+                Dr. Kenison Shrestha
+              </h3>
+              <a
+                href="https://www.google.com/maps/place/Dr.+Kenison+Shrestha/@27.669555,85.322247,16z/data=!4m6!3m5!1s0x39eb1998c481c529:0x1f7229404337198a!8m2!3d27.6695554!4d85.3222467!16s%2Fg%2F11qz_szmxk?hl=en&entry=ttu"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Directions to Dr. Kenison Shrestha"
+                class="w-8 h-8 rounded-full bg-[#FBF2EA] hover:bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 transition-colors"
+              >
+                <i
+                  class="ph-bold ph-arrow-bend-up-right text-base"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+
+            <p class="lato text-[13px] leading-[18px] text-[#656562] mb-3">
+              Karunya Health Care (Mahalaxmisthan) &amp; Expert Clinic
+              (Lagankhel), Lalitpur
+            </p>
+
+            <a
+              href="https://www.google.com/maps/place/Dr.+Kenison+Shrestha/@27.669555,85.322247,16z/data=!4m6!3m5!1s0x39eb1998c481c529:0x1f7229404337198a!8m2!3d27.6695554!4d85.3222467!16s%2Fg%2F11qz_szmxk?hl=en&entry=ttu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#32243E] hover:text-[#463C53] transition-colors"
+            >
+              <span>Open in Maps</span>
+              <i
+                class="ph-bold ph-arrow-up-right text-xs"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mobile Quick Link Bar Below Map -->
+        <div
+          class="sm:hidden mt-3 rounded-[16px] bg-white p-4 flex items-center justify-between gap-3 shadow-xs"
+        >
+          <div>
+            <p class="sora text-[15px] font-semibold text-[#281e34]">
+              Dr. Kenison Shrestha
+            </p>
+            <p class="lato text-[13px] text-[#656562]">
+              Lalitpur, Bagmati Province
+            </p>
+          </div>
+          <a
+            href="https://www.google.com/maps/place/Dr.+Kenison+Shrestha/@27.669555,85.322247,16z/data=!4m6!3m5!1s0x39eb1998c481c529:0x1f7229404337198a!8m2!3d27.6695554!4d85.3222467!16s%2Fg%2F11qz_szmxk?hl=en&entry=ttu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="shrink-0 px-4 py-2 rounded-full bg-[#32243E] text-white sora text-[13px] font-semibold"
+          >
+            Open in Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="mx-2">
+      <footer
+        class="bg-[#32243E] text-white max-w-[101rem] mx-auto my-4 md:my-6 rounded-[24px] px-4 sm:px-6 pt-14 sm:pt-16 pb-8 shadow-[0_18px_40px_rgba(35,25,45,0.14)]"
+      >
+        <div class="max-w-7xl mx-auto">
+          <!-- Top Row: Brand/Intro, Our Services, Quick Links, Contact Information -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12"
+          >
+            <!-- Column 1: Brand, Intro & Socials -->
+            <div class="lg:col-span-3 flex flex-col gap-5 min-w-0">
+              <a
+                href="/index.html"
+                class="flex items-center gap-3.5 group min-w-0"
+              >
+                <div
+                  class="hidden sm:block sm:w-14 sm:h-14 rounded-full shrink-0 overflow-hidden transition-transform duration-300 group-hover:scale-105"
+                >
+                  <img
+                    src="./assets/logo.jpg"
+                    alt="Dr. Kenison Shrestha"
+                    class="w-full h-full rounded-full object-cover object-top"
+                  />
+                </div>
+                <div class="leading-snug min-w-0">
+                  <span
+                    class="block text-[18px] sm:text-[20px] font-semibold tracking-tight text-white lato"
+                  >
+                    Dr. Kenison Shrestha
+                  </span>
+                  <span
+                    class="block text-[13px] sm:text-[14px] font-normal tracking-normal text-white/80 sora mt-0.5"
+                  >
+                    Consultant Psychiatrist
+                  </span>
+                </div>
+              </a>
+
+              <p
+                class="lato text-[16px] sm:text-[17px] leading-[26px] text-white/90 break-words"
+              >
+                We provide compassionate, evidence-based therapy and psychiatric
+                care to support emotional well-being &amp; personal growth.
+              </p>
+
+              <div class="pt-2 space-y-3">
+                <p
+                  class="sora text-[18px] sm:text-[20px] font-semibold text-white"
+                >
+                  Follow Us on Socials:
+                </p>
+                <div class="flex items-center gap-2.5 flex-wrap">
+                  <a
+                    href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-facebook-logo text-xl"></i>
+                  </a>
+                  <a
+                    href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-instagram-logo text-xl"></i>
+                  </a>
+                  <a
+                    href="https://youtube.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-youtube-logo text-xl"></i>
+                  </a>
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#E9FFF4] text-white hover:text-[#32243E] flex items-center justify-center transition-colors duration-300"
+                  >
+                    <i class="ph ph-linkedin-logo text-xl"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 2: Our Services -->
+            <div class="lg:col-span-3 space-y-6">
+              <h3
+                class="sora text-[20px] font-semibold text-white leading-[30px]"
+              >
+                Our Services
+              </h3>
+              <ul class="space-y-4 lato text-[17px] text-white">
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Psychiatric Consultation
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Individual Therapy
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Stress &amp; Anxiety Care
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Online Consultation
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="#services"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Family &amp; Counselling Support
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Quick Links -->
+            <div class="lg:col-span-3 space-y-6">
+              <h3
+                class="sora text-[20px] font-semibold text-white leading-[30px]"
+              >
+                Quick Links
+              </h3>
+              <ul class="space-y-4 lato text-[17px] text-white">
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/index.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Home
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/about.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    About Us
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/services.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Services
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/blogs.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Blog
+                  </a>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-[#E9FFF4] shrink-0"
+                  ></span>
+                  <a
+                    href="/contact.html"
+                    class="hover:text-[#E9FFF4] transition-colors"
+                  >
+                    Contact Us
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Phone, Email & OPD Days -->
+            <div class="lg:col-span-3 space-y-6">
+              <h3
+                class="sora text-[20px] font-semibold text-white leading-[30px]"
+              >
+                Contact Information
+              </h3>
+
+              <div class="space-y-4 lato">
+                <div class="flex items-start gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph-bold ph-phone text-lg"></i>
+                  </span>
+                  <div>
+                    <p class="text-white text-[17px]">Phone Number</p>
+                    <p class="text-[18px] font-semibold text-white">
+                      <a href="tel:9851096229" class="hover:text-[#E9FFF4]">
+                        9851096229
+                      </a>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph-bold ph-envelope text-lg"></i>
+                  </span>
+                  <div>
+                    <p class="text-white text-[17px]">Email Address</p>
+                    <a
+                      href="mailto:info@relivaclinic.com"
+                      class="text-[18px] font-semibold text-white hover:text-[#E9FFF4] transition-colors"
+                    >
+                      info@relivaclinic.com
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#E9FFF4] text-[#32243E] flex items-center justify-center shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  >
+                    <i class="ph-bold ph-calendar-check text-lg"></i>
+                  </span>
+                  <div>
+                    <p class="text-white text-[17px]">OPD Days</p>
+                    <p class="text-[18px] font-semibold text-[#E9FFF4]">
+                      Sunday &ndash; Saturday
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Row: Clinic Shifts in Glass Cards -->
+          <div class="border-t border-white/15 py-7">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lato">
+              <!-- Glass Card 1: Morning OPD -->
+              <a
+                href="https://karunyahealthnepal.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative rounded-[20px] bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-5 sm:p-6 flex flex-col justify-between gap-4 min-h-[165px] transition-colors duration-300"
+              >
+                <!-- Top Row: Label + White Logo Badge -->
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p
+                      class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
+                    >
+                      Morning OPD
+                    </p>
+                    <p class="text-[17px] font-medium text-white leading-snug">
+                      Karunya Health Care Pvt. Ltd.
+                    </p>
+                  </div>
+
+                  <div
+                    class="w-20 h-20 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300"
+                  >
+                    <img
+                      src="./assets/logo_KHN.png"
+                      alt="Karunya Health Care Logo"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                </div>
+
+                <!-- Bottom Details -->
+                <div class="space-y-0.5">
+                  <p class="text-white/80 text-[15px] font-normal">
+                    Mahalaxmisthan, Lalitpur
+                  </p>
+                  <p class="text-white/80 text-[15px] font-normal">
+                    9765024111
+                  </p>
+                </div>
+              </a>
+
+              <!-- Glass Card 2: Afternoon OPD -->
+              <a
+                href="https://expertclinicnepal.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative rounded-[20px] bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-5 sm:p-6 flex flex-col justify-between gap-4 min-h-[165px] transition-colors duration-300"
+              >
+                <!-- Top Row: Label + White Logo Badge -->
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p
+                      class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
+                    >
+                      Afternoon OPD
+                    </p>
+                    <p class="text-[17px] font-medium text-white leading-snug">
+                      Expert Clinic
+                    </p>
+                  </div>
+
+                  <div
+                    class="w-20 h-20 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300"
+                  >
+                    <img
+                      src="./assets/expert-clinic.png"
+                      alt="Expert Clinic Logo"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                </div>
+
+                <!-- Bottom Details -->
+                <div class="space-y-0.5">
+                  <p class="text-white/80 text-[15px] font-normal">
+                    Lagankhel, Lalitpur
+                  </p>
+                  <p class="text-white/80 text-[15px] font-normal">
+                    015453097 , 015453098 , 9861508888
+                  </p>
+                </div>
+              </a>
+
+              <!-- Glass Card 3: Online & In-Person OPD -->
+              <a
+                href="https://wa.me/9779851096229"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative rounded-[20px] bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-5 sm:p-6 flex flex-col justify-between gap-4 min-h-[165px] transition-colors duration-300"
+              >
+                <!-- Top Row: Label + White Logo Badge -->
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p
+                      class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
+                    >
+                      OPD Days &amp; Sessions
+                    </p>
+                    <p class="text-[17px] font-medium text-white leading-snug">
+                      Sunday &ndash; Saturday
+                    </p>
+                  </div>
+
+                  <div
+                    class="w-20 h-20 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300"
+                  >
+                    <img
+                      src="./assets/logo-reliva.png"
+                      alt="Reliva Logo"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                </div>
+
+                <!-- Bottom Details -->
+                <div class="space-y-0.5">
+                  <p class="text-white/80 text-[15px] font-normal">
+                    Online &amp; In-Person Sessions
+                  </p>
+                  <p class="text-white/80 text-[15px] font-normal">
+                    WhatsApp / Viber: 9851096229
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Copyright & Developer Credit -->
+          <div
+            class="border-t border-white/15 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left"
+          >
+            <p class="lato text-[12px] sm:text-[14px] text-white">
+              Copyright &copy; 2026 Reliva. All rights reserved.
+            </p>
+
+            <div
+              class="flex items-center gap-2 lato text-[12px] sm:text-[14px] text-white"
+            >
+              <span>Developed by</span>
+              <img
+                src="./assets/White-Logo.png"
+                alt="Developer logo"
+                class="h-7 w-auto object-contain shrink-0"
+              />
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./scripts/menu.js"></script>
+    <script src="./scripts/index.js"></script>
+    <script src="./scripts/video.js"></script>
+    <script src="./scripts/faq.js "></script>
+    <script src="./scripts/testimonial.js"></script>
+  </body>
+</html>
