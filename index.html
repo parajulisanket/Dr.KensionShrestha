@@ -223,7 +223,7 @@
 
             <!-- Divider Line & Stats -->
             <div
-              class="sora pt-8 sm:pt-10 border-t border-white/15 flex flex-wrap items-center gap-8 sm:gap-14 max-w-xl divide-x divide-white/15"
+              class="sora pt-8 sm:pt-10 border-t border-white/15 flex flex-wrap items-center gap-8 sm:gap-14 max-w-xl divide divide-none md:divide-x md:divide-white/15"
             >
               <div>
                 <span
@@ -809,111 +809,117 @@
     </section>
 
     <!-- video part -->
-    <section
-      class="anim-up max-w-[101rem] mx-auto my-4 md:my-20 rounded-[20px]"
-    >
-      <div
-        class="group relative w-full h-[420px] sm:h-[520px] lg:h-[880px] rounded-[20px] overflow-hidden bg-[#281e34] shadow-sm select-none"
+    <div class="mx-2">
+      <section
+        class="anim-up max-w-[101rem] mx-auto my-4 md:my-20 rounded-[20px]"
       >
-        <!-- Background Image -->
-        <img
-          src="./assets/video-part-bg.jpg"
-          alt="Mental Health Issues — Dr. Kenison Shrestha"
-          class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-        />
-
-        <!-- Left Plum Gradient  -->
         <div
-          class="absolute inset-0 pointer-events-none"
-          style="
-            background: linear-gradient(
-              90deg,
-              #433950 0%,
-              rgba(67, 57, 80, 0.88) 30%,
-              rgba(67, 57, 80, 0.35) 60%,
-              rgba(67, 57, 80, 0) 100%
-            );
-          "
-        ></div>
-
-        <!-- Left Content (CHANGED: now inside max-w-7xl container) -->
-        <div
-          class="relative z-10 h-full flex items-start sm:items-center pt-8 sm:pt-0"
+          class="group relative w-full h-[420px] sm:h-[520px] lg:h-[880px] rounded-[20px] overflow-hidden bg-[#281e34] shadow-sm select-none"
         >
-          <div class="max-w-7xl mx-auto w-full px-4 sm:px-6">
-            <div class="max-w-md lg:max-w-xl">
-              <div
-                class="anim-up delay-1 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/10 backdrop-blur-sm text-[14px] font-medium leading-[14px] mb-5"
-              >
-                <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
-                <span class="text-white sora">Watch &amp; Learn</span>
-              </div>
+          <!-- Background Image -->
+          <img
+            src="./assets/video-part-bg.jpg"
+            alt="Mental Health Issues — Dr. Kenison Shrestha"
+            class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+          />
 
-              <h2
-                data-letter-animate
-                class="sora text-3xl sm:text-4xl lg:text-[66px] font-semibold leading-relaxed lg:leading-[78px] tracking-[-0.02em] text-[#fefefe] mb-5"
-              >
-                Watch the full video to discover <br />
-                everything we offer
-              </h2>
+          <!-- Left Plum Gradient  -->
+          <div
+            class="absolute inset-0 pointer-events-none"
+            style="
+              background: linear-gradient(
+                90deg,
+                #433950 0%,
+                rgba(67, 57, 80, 0.88) 30%,
+                rgba(67, 57, 80, 0.35) 60%,
+                rgba(67, 57, 80, 0) 100%
+              );
+            "
+          ></div>
 
-              <p
-                class="lato hidden sm:block text-[16px] lg:text-[18px] text-white/80 leading-[27px] max-w-md mb-7"
-              >
-                Dr. Kenison Shrestha explains common mental health issues,
-                symptoms and treatment in simple words.
-              </p>
+          <!-- Left Content (CHANGED: now inside max-w-7xl container) -->
+          <div
+            class="relative z-10 h-full flex items-start sm:items-center pt-8 sm:pt-0"
+          >
+            <div class="max-w-7xl mx-auto w-full px-4 sm:px-6">
+              <div class="max-w-md lg:max-w-xl">
+                <div
+                  class="anim-up delay-1 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/10 backdrop-blur-sm text-[14px] font-medium leading-[14px] mb-5"
+                >
+                  <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                  <span class="text-white sora">Watch &amp; Learn</span>
+                </div>
 
-              <div
-                class="hidden sm:flex items-center gap-4 text-white/80 text-sm sora"
-              >
-                <span class="inline-flex items-center gap-2">
-                  <i class="ph ph-clock"></i> 2 min watch
-                </span>
+                <h2
+                  data-letter-animate
+                  class="sora text-3xl sm:text-4xl lg:text-[66px] font-semibold leading-relaxed lg:leading-[78px] tracking-[-0.02em] text-[#fefefe] mb-5"
+                >
+                  Watch the full video to discover <br />
+                  everything we offer
+                </h2>
+
+                <p
+                  class="lato hidden sm:block text-[16px] lg:text-[18px] text-white/80 leading-[27px] max-w-md mb-7"
+                >
+                  Dr. Kenison Shrestha explains common mental health issues,
+                  symptoms and treatment in simple words.
+                </p>
+
+                <div
+                  class="hidden sm:flex items-center gap-4 text-white/80 text-sm sora"
+                >
+                  <span class="inline-flex items-center gap-2">
+                    <i class="ph ph-clock"></i> 2 min watch
+                  </span>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <!-- Play Button (CHANGED: sm:left-[62%] moves it right) -->
-        <button
-          type="button"
-          id="open-video-modal"
-          data-video-id="y_3Tew_7yfU"
-          aria-label="Play video: Mental Health Issues with Dr. Kenison Shrestha"
-          class="absolute left-1/2 sm:left-[62%] -translate-x-1/2 bottom-6 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white/25 hover:bg-[#E9FFF4] hover:text-black backdrop-blur-md border border-white/40 flex items-center justify-center text-white shadow-lg transition-all duration-300 cursor-pointer"
-        >
-          <span class="play-ring" aria-hidden="true"></span>
-          <span class="play-ring play-ring--2" aria-hidden="true"></span>
-
-          <svg
-            class="play-curve w-full h-full overflow-visible"
-            viewBox="0 0 100 100"
-            aria-hidden="true"
+          <!-- Play Button (CHANGED: sm:left-[62%] moves it right) -->
+          <button
+            type="button"
+            id="open-video-modal"
+            data-video-id="y_3Tew_7yfU"
+            aria-label="Play video: Mental Health Issues with Dr. Kenison Shrestha"
+            class="absolute left-1/2 sm:left-[62%] -translate-x-1/2 bottom-6 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white/25 hover:bg-[#E9FFF4] hover:text-black backdrop-blur-md border border-white/40 flex items-center justify-center text-white shadow-lg transition-all duration-300 cursor-pointer"
           >
-            <defs>
-              <!-- convex (dome) arc along the TOP of the circle -->
-              <path id="play-arc" d="M 17 50 A 33 33 0 0 1 83 50" fill="none" />
-            </defs>
-            <text
-              fill="currentColor"
-              class="sora"
-              font-size="15"
-              font-weight="500"
-              letter-spacing="3"
-              text-anchor="middle"
-            >
-              <textPath href="#play-arc" startOffset="50%">PLAY</textPath>
-            </text>
-          </svg>
+            <span class="play-ring" aria-hidden="true"></span>
+            <span class="play-ring play-ring--2" aria-hidden="true"></span>
 
-          <!-- Centered pause icon -->
-          <i
-            class="ph-fill ph-pause text-3xl leading-none pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
-            aria-hidden="true"
-          ></i>
-        </button>
-      </div>
-    </section>
+            <svg
+              class="play-curve w-full h-full overflow-visible"
+              viewBox="0 0 100 100"
+              aria-hidden="true"
+            >
+              <defs>
+                <!-- convex (dome) arc along the TOP of the circle -->
+                <path
+                  id="play-arc"
+                  d="M 17 50 A 33 33 0 0 1 83 50"
+                  fill="none"
+                />
+              </defs>
+              <text
+                fill="currentColor"
+                class="sora"
+                font-size="15"
+                font-weight="500"
+                letter-spacing="3"
+                text-anchor="middle"
+              >
+                <textPath href="#play-arc" startOffset="50%">PLAY</textPath>
+              </text>
+            </svg>
+
+            <!-- Centered pause icon -->
+            <i
+              class="ph-fill ph-pause text-3xl leading-none pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+              aria-hidden="true"
+            ></i>
+          </button>
+        </div>
+      </section>
+    </div>
 
     <!-- Video Popup Modal -->
     <div
@@ -1440,18 +1446,21 @@
                 type="button"
                 id="prev-testimonial"
                 aria-label="Previous testimonial"
-                class="w-14 h-14 rounded-full bg-[#FBF2EA] hover:bg-[#32243E] text-[#281e34] hover:text-white border border-[#2c1e31]/15 flex items-center justify-center transition-colors duration-300 cursor-pointer"
+                class="w-10 h-10 md:w-14 md:h-14 rounded-full bg-[#FBF2EA] hover:bg-[#32243E] text-[#281e34] hover:text-white border border-[#2c1e31]/15 flex items-center justify-center transition-colors duration-300 cursor-pointer"
               >
-                <i class="ph-bold ph-arrow-left text-xl" aria-hidden="true"></i>
+                <i
+                  class="ph-bold ph-arrow-left text-base md:text-xl"
+                  aria-hidden="true"
+                ></i>
               </button>
               <button
                 type="button"
                 id="next-testimonial"
                 aria-label="Next testimonial"
-                class="w-14 h-14 rounded-full bg-[#FBF2EA] hover:bg-[#32243E] text-[#281e34] hover:text-white border border-[#2c1e31]/15 flex items-center justify-center transition-colors duration-300 cursor-pointer"
+                class="w-10 h-10 md:w-14 md:h-14 rounded-full bg-[#FBF2EA] hover:bg-[#32243E] text-[#281e34] hover:text-white border border-[#2c1e31]/15 flex items-center justify-center transition-colors duration-300 cursor-pointer"
               >
                 <i
-                  class="ph-bold ph-arrow-right text-xl"
+                  class="ph-bold ph-arrow-right text-base md:text-xl"
                   aria-hidden="true"
                 ></i>
               </button>
@@ -1471,7 +1480,7 @@
           <div class="max-w-2xl">
             <!-- Pill Badge -->
             <div
-              class="anim-up delay-1 w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#2c1e31]/12 text-[14px] font-medium text-[#352a44] mb-5 sora shadow-[0_2px_10px_rgba(44,30,49,0.03)]"
+              class="anim-up delay-1 w-fit inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FBF2EA] border border-[#EDE4DE] text-[14px] font-medium text-[#352a44] mb-5 sora shadow-[0_2px_10px_rgba(44,30,49,0.03)]"
             >
               <span class="w-1.5 h-1.5 rounded-full bg-[#352a44]"></span>
               <span>Latest Blogs</span>
