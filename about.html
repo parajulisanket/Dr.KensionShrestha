@@ -197,16 +197,16 @@
       </section>
     </div>
 
-    <!-- aboutus  -->
+    <!-- about -->
     <section class="py-16 sm:py-24 px-4">
       <div
         class="max-w-[85rem] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-4 items-center"
       >
         <!-- Left Column: Balanced Image Container with Overlapping Stat Card -->
         <div class="lg:col-span-6 w-full flex justify-center">
-          <div class="anim-up relative w-full max-w-[440px] pb-8 sm:pb-10">
+          <div class="anim-up relative w-full max-w-[440px]">
             <!-- Main Image -->
-            <div class="w-full h-auto rounded-[24px] overflow-hidden">
+            <div class="w-full h-full rounded-[24px] overflow-hidden">
               <img
                 src="./assets/about-main.png"
                 alt="Dr. Kenison Shrestha psychiatric and therapy consultation"
@@ -294,91 +294,77 @@
 
           <!-- Highlighted Info Card (Personal & Clinical Background) -->
           <div
-            class="anim-up delay-2 rounded-[18px] bg-white px-8 py-8 border border-[#2c1e31]/5 flex items-start gap-4 mb-10"
+            class="anim-up delay-2 rounded-[18px] bg-white px-8 py-8 border border-[#2c1e31]/5 flex items-start gap-4"
           >
-            <div
-              class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#e9fff4] text-[#2c1e31] flex items-center justify-center shrink-0 text-2xl"
-            >
-              <i class="ph ph-stethoscope"></i>
-            </div>
-            <div>
-              <h3
-                class="sora text-base sm:text-[20px] font-semibold text-[#352a44] mb-1.5"
-              >
-                Dr. Kenison Shrestha — Consultant Psychiatrist
-              </h3>
-              <p
-                class="lato text-[15px] sm:text-[17px] leading-[26px] sm:leading-[27px] text-[#656562]"
-              >
-                M.B.B.S (Nepalgunj Medical College) and M.D. in psychiatry (IOM,
-                TUTH, Govt. Scholarship).
-              </p>
-            </div>
-          </div>
-
-          <!-- Phone & Associated Clinics / Hospitals Row -->
-          <div
-            class="anim-up delay-3 pb-7 mb-7 border-b border-[#2c1e31]/12 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center"
-          >
-            <!-- Phone -->
-            <div class="sm:col-span-6 flex items-center gap-3.5">
-              <div
-                class="w-11 h-11 rounded-full bg-[#e9fff4] text-[#2c1e31] flex items-center justify-center shrink-0 text-xl"
-              >
-                <i class="ph ph-phone-call"></i>
-              </div>
-              <div>
-                <span class="lato block text-sm sm:text-[17px] text-[#685f72]"
-                  >Phone Number</span
-                >
-                <a
-                  href="tel:9851096229"
-                  class="mt-4 sora text-base sm:text-[20px] font-semibold text-[#23192d] hover:text-[#433950] transition"
-                >
-                  9851096229
-                </a>
-              </div>
-            </div>
-
-            <!-- Associated Clinics & Hospitals Summary -->
-            <div
-              class="anim-up delay-3 sm:col-span-6 flex items-center gap-3.5 sm:border-l sm:border-[#2c1e31]/12 sm:pl-6"
-            >
-              <div class="flex -space-x-2.5 shrink-0">
+            <div class="flex w-full flex-col">
+              <!-- MBBS -->
+              <div class="flex items-start gap-4">
                 <span
-                  class="w-9 h-9 rounded-full bg-[#433950] text-white text-xs font-semibold flex items-center justify-center ring-2 ring-[#faf4ef]"
+                  class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#effff6]"
                 >
-                  KH
+                  <i
+                    class="ph ph-graduation-cap text-[26px] text-[#352a44]"
+                    aria-hidden="true"
+                  ></i>
                 </span>
-                <span
-                  class="w-9 h-9 rounded-full bg-[#5b4d6b] text-white text-xs font-semibold flex items-center justify-center ring-2 ring-[#faf4ef]"
-                >
-                  EC
-                </span>
-                <span
-                  class="w-9 h-9 rounded-full bg-[#23192d] text-[#e9fff4] text-sm font-bold flex items-center justify-center ring-2 ring-[#faf4ef]"
-                >
-                  +4
-                </span>
+                <div class="flex-1 border-b border-[#352a44]/10 pb-5">
+                  <h3
+                    class="sora text-[18px] font-semibold text-[#352a44] mb-1"
+                  >
+                    MBBS
+                  </h3>
+                  <p class="lato text-[15px] leading-[24px] text-[#656562]">
+                    Kathmandu University – Nepalgunj Medical College
+                  </p>
+                </div>
               </div>
-              <p
-                class="lato text-sm sm:text-[17px] leading-[22px] text-[#656562]"
-              >
-                Helping You Grow,<br />
-                Heal &amp; Thrive
-              </p>
-            </div>
-          </div>
 
-          <!-- CTA Button -->
-          <div class="anim-up delay-3 flex flex-wrap items-center gap-4">
-            <a href="#contact" class="reliva-btn reliva-btn">
-              <span class="reliva-btn__label">More About Us</span>
-              <i
-                class="ph-bold ph-arrow-up-right reliva-btn__arrow"
-                aria-hidden="true"
-              ></i>
-            </a>
+              <!-- MD Psychiatry -->
+              <div class="flex items-start gap-4 pt-5">
+                <span
+                  class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#effff6]"
+                >
+                  <i
+                    class="ph ph-brain text-[26px] text-[#352a44]"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+                <div class="flex-1 border-b border-[#352a44]/10 pb-5">
+                  <h3
+                    class="sora text-[18px] font-semibold text-[#352a44] mb-1"
+                  >
+                    MD Psychiatry
+                  </h3>
+                  <p class="lato text-[15px] leading-[24px] text-[#656562]">
+                    Institute of Medicine (IOM), Tribhuvan University Teaching
+                    Hospital (TUTH)
+                  </p>
+                </div>
+              </div>
+
+              <!-- Clinical Experience -->
+              <div class="flex items-start gap-4 pt-5">
+                <span
+                  class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#effff6]"
+                >
+                  <i
+                    class="ph ph-stethoscope text-[26px] text-[#352a44]"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+                <div class="flex-1">
+                  <h3
+                    class="sora text-[18px] font-semibold text-[#352a44] mb-1"
+                  >
+                    Clinical Experience
+                  </h3>
+                  <p class="lato text-[15px] leading-[24px] text-[#656562]">
+                    Psychiatric practice since 2019, including experience in
+                    hospital-based mental healthcare
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1680,7 +1666,7 @@
                     <p
                       class="sora text-[13px] font-semibold text-[#E9FFF4] mb-1"
                     >
-                      Morning OPD
+                      Morning and Evening OPD
                     </p>
                     <p class="text-[17px] font-medium text-white leading-snug">
                       Karunya Health Care Pvt. Ltd.
@@ -1704,7 +1690,7 @@
                     Mahalaxmisthan, Lalitpur
                   </p>
                   <p class="text-white/80 text-[15px] font-normal">
-                    9765024111
+                    01-5424111, 9765024111, 9704013711
                   </p>
                 </div>
               </a>
